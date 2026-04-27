@@ -1,0 +1,86 @@
+body {
+    background-color: #f0f8ff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding:10px;
+    
+}
+
+#shop-btn {
+    font-family: monospace;
+    font-size: 32px;
+    position: absolute; 
+    top: 16px;
+    right: 16px;
+    background: rgb(67, 67, 67);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    color: white;
+}
+
+#shop-btn:hover {
+    background: rgb(39, 39, 39);
+    transition: 0.5s;
+}
+
+.shop-container {
+    background: rgb(67, 67, 67);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    color: white;
+    display: none;
+}
+
+.pet-container {
+    background: rgb(67, 67, 67);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    color: white;
+}
+.stats p {
+    font-size: 24px;
+    color: #ebe9e9;
+}
+.controls button {
+    font-size: 24px;
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 18px;
+    cursor: pointer;
+    color: rgb(0, 0, 0);
+}
+#feed-btn{
+    background: #ed2a82;
+    color: white;
+    border: 2px solid #ffd13a;
+}
+
+#feed-btn:hover {
+    background-color: #d61c6f;
+    transition: 0.5s;
+}
+#play-btn{
+    background: #5996ff;
+    color: rgb(255, 255, 255);
+    border: 2px solid #ffd13a;
+}
+
+#play-btn:hover {
+    background-color: #3a6ed8;
+    transition: 0.5s;
+}
+
+img{
+    width: 100%;
+    max-width: 400px;
+    border-radius: 15px;
+    border: solid 3px #ccc;
+}

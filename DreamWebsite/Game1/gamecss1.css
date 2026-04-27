@@ -1,0 +1,79 @@
+body{
+    background-color:#449DD1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0
+}
+
+.text span.odd:hover {
+    color: black;
+    transition: 0.09s;
+}
+
+
+
+.text{
+    color:white;
+    font-size: 20px;
+    font-family:monospace;
+
+}
+
+.sustext{
+    display: none;
+    color:white;
+    font-size: 20px;
+    font-family:monospace;
+    margin:0px;
+}
+
+.start-btn{
+    background-color:#3943B7;
+    color:white;
+    border-radius:6px;
+    font-size:20px;
+    border:None;
+    font-family:monospace;
+    box-shadow:2px 3px #212eb8;
+    transition:0.3s;
+}
+
+.start-btn:hover{
+    background-color:#3b49dd;
+}
+
+.loser-btn{
+    background-color:#eeff00;
+    display:none;
+    color:black;
+    border-radius:6px;
+    font-size:20px;
+    border:None;
+    font-family:monospace;
+    box-shadow:2px 3px #cddb08;
+    transition:0.3s;
+}
+
+.loser-btn:hover{
+    background-color:#cddb08;
+}
+
+@keyframes colorChange {
+    0%   { color: white; }
+    25%  { color: #add8e6; }
+    50%  { color: #74b4c7; }
+    75%  { color: #add8e6; }
+    100% { color: white; }
+}
+
+.text span.pulse {
+    animation: colorChange 2s infinite;
+}
+
+a{
+    text-decoration: none;
+    color:white
+}
