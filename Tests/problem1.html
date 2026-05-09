@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body {
+    margin: 0;
+    overflow: hidden;
+    background: black;
+  }
+
+  .obj {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: white;
+    animation: glide linear forwards;
+  }
+
+  @keyframes glide {
+    from {
+      transform: translate(0, 0);
+    }
+    to {
+      transform: translate(var(--dx), var(--dy));
+    }
+  }
+</style>
+</head>
+<body>
+
+<script>
+function spawn() {
+  const el = document.createElement("div");
+  el.className = "obj";
+
+  // random start position
+  const x = Math.random() * window.innerWidth;
+  const y = Math.random() * window.innerHeight;
+
+  // random movement
+  const dx = (Math.random() * 1400 - 200) + "px";
+  const dy = (Math.random() * 1400 - 200) + "px";
+
+  el.style.left = x + "px";
+  el.style.top = y + "px";
+
+  // pass values into CSS
+  el.style.setProperty("--dx", dx);
+  el.style.setProperty("--dy", dy);
+
+  // random duration
+  el.style.animationDuration = (2 + Math.random() * 3) + "s";
+
+  document.body.appendChild(el);
+
+  // remove after animation ends
+  setTimeout(() => el.remove(), 5000);
+}
+
+// spawn repeatedly
+setInterval(spawn, 1000);
+</script>
+
+</body>
+</html>

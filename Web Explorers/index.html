@@ -1,0 +1,45 @@
+<html>
+
+<head>
+    <title>Життя на Марсі</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="#idle-game">Марс IDLE-602</a>
+        </nav>
+    </header>
+    <main>
+        <section id="idle-game">
+        <audio id="background-music" src="./Audio/background_music.mp3" autoplay loop></audio>
+        <p id="austronaut_count"></p>
+        <p id="iron_count"></p>
+        <div id="game-images">
+            <img src="./Images/research_center.png" alt="Наукова лабораторія" id="research_center" width="125" height="100">
+            <img src="./Images/iron.png" alt="Залізо" id="iron" width="70" height="70">
+            <img src="./Images/command_center.png" alt="Командний центр" id="command-center" width="150" height="100">
+            <img src="./Images/austronaut_backward.png" alt="Астронавт" id="austronaut" width="25" height="50">
+        </div>    
+            <div class="sidebar">
+                <div class="sidebar-btns">
+                    <button class="sidebar-btn" id="command-center-btn">Створити командний центр <strong>-50</strong><img src="./Images/iron.png" class="emoji"></button>
+                    <button class="sidebar-btn" id="research-center-btn">Створити наукову лабораторію <strong>-40</strong><img src="./Images/iron.png" class="emoji2"></img></button>
+                    <button class="sidebar-btn" id="living-quarters">Створити житлову секцію</button>
+                    <button class="sidebar-btn" id="electricity-btn">Створити енергетичний комплекс</button>
+                </div>
+            </div>
+            <div class="sidebar-actions">
+                <button class="sidebar-btn" id="austronaut-btn">Створити астронавта</button>
+                <button class="sidebar-btn" id="upgrade-btn-austronaut">Збільшити місце для астронавтів<strong>-25</strong><img src="./Images/iron.png" class="emoji3"></img></button>
+                <button class="sidebar-btn" id="upgrade-btn-carry-space">Збільшити кількість заліза на 2 за 1 похід <strong>-35</strong><img src="./Images/iron.png" class="emoji4"></button>
+            </div>
+        </section>
+
+
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,411 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    margin: 0px;
+    font-family: "Inter", sans-serif;
+
+}
+header{
+
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 20px 110px;
+gap: 53px;
+
+
+height: 100px;
+
+
+/* Inside auto layout */
+
+
+
+   
+}
+
+.logo{
+    /* logo */
+
+margin: 0 auto;
+width: 89px;
+height: 66px;
+
+background: url(TechVerse_Logo.png);
+
+
+}
+
+.menu{
+    list-style: none;
+    display:flex;
+    flex-direction: row;
+    /* menu */
+
+
+justify-content: flex-end;
+align-items: center;
+padding: 30px 0px;
+gap: 40px;
+
+margin: 0 auto;
+width: 1131px;
+height: 80px;
+
+
+
+
+}
+
+.menu-elements{
+    /* Головна */
+
+width: 89px;
+height: 17px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 17px;
+/* identical to box height, or 93% */
+text-transform: uppercase;
+
+color: #000000;
+
+
+}
+
+main{
+    max-width:1200px;
+    margin:0 auto;
+    padding:40px;
+    
+    
+}
+
+.hero-section{
+display:flex;
+justify-content: center;
+align-items:center;
+
+flex-direction: column;
+align-items: flex-start;
+padding: 40px;
+gap: 20px;
+
+width: 1200px;
+max-width: 1200px;
+height: 550px;
+min-height: 550px;
+
+background: url(Gemini_Generated_Image_ahccukahccukahcc.png), #D3E9FF;
+border-radius: 32px;
+background: #D3E9FF top center / 100% no-repeat url(https://api.logikaschool.com.ua/media/library/44b094a8_phone_background.png);
+
+}
+
+.cta-title{
+
+
+width: 500px;
+max-width: 500px;
+height: 140px;
+
+}
+
+.cta-button{
+    /* cta-button */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 14px 85px;
+
+width: 305px;
+height: 50px;
+
+background: #D3E9FF;
+border: 1px solid #000000;
+border-radius: 200px;
+
+order: 1;
+/* Переглянути каталог */
+
+
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 18px;
+line-height: 22px;
+/* identical to box height, or 120% */
+text-align: center;
+
+color: #000000;
+
+
+
+
+}
+
+.products-section{
+    box-sizing:border-box;
+    /* products-section */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 40px 0px;
+
+gap: 40px;
+
+width: 1440px;
+height: 559px;
+
+order: 2;
+align-self: stretch;
+
+
+    
+}
+
+
+.product-cards{
+    /* products-cards */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: flex-start;
+align-content: space-between;
+padding: 0px;
+gap: 50px 20px;
+
+width: 1180px;
+max-width: 1200px;
+height: 386px;
+
+order: 1;
+
+
+}
+
+.price-card{
+
+width: 240px;
+height: 22px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 22px;
+/* identical to box height, or 108% */
+
+color: #645FD3;
+
+
+/* Inside auto layout */
+
+order: 2;
+align-self: stretch;
+
+
+}
+
+.card{
+    /* card */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 10px;
+gap: 10px;
+text-align:center;
+width: 280px;
+height: 386px;
+
+border: 1px solid #000000;
+border-radius: 32px;
+
+
+}
+
+.img-card{
+    padding-top:20px ;
+    height: 60%;
+}
+
+.price-card{
+    padding-bottom:30px;
+}
+
+.contact-section{
+    /* contact-section */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 43px 0px;
+gap: 28px;
+
+width: 1200px;
+max-width: 1200px;
+height: 478px;
+
+background: #D3E9FF;
+border-radius: 16px;
+
+order: 3;
+
+
+}
+
+
+.contact-text{
+    /* contact-text */
+
+width: 350px;
+max-width: 350px;
+height: 105px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 42px;
+line-height: 52px;
+/* or 125% */
+text-align: center;
+
+color: #000000;
+}
+
+.contact-form{
+    /* contact-form */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 400px;
+height: 50px;
+order: 2;
+}
+
+.input-phone{
+    /* input-phone */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 16px 23px;
+gap: 10px;
+
+width: 270px;
+height: 50px;
+
+background: #D3E9FF;
+border: 1px solid #000000;
+border-radius: 54px 0px 0px 54px;
+
+}
+
+.submit-button{
+    /* submit-button */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 16px 33px;
+
+width: 130px;
+height: 50px;
+
+/* Зателефонуйте */
+
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 17px;
+/* identical to box height, or 120% */
+text-align: center;
+
+color: #FFFFFF;
+
+background: #000000;
+border-radius: 0px 200px 200px 0px;
+
+order: 1;
+flex-grow: 1;
+
+}
+
+footer{
+    /* footer */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: flex-start;
+align-content: space-between;
+padding: 40px 120px;
+gap: 167px 40px;
+
+width: 1440px;
+height: 239px;
+min-height: 200px;
+
+background: #F8F9FA;
+
+/* Inside auto layout */
+
+order: 4;
+
+
+}
+
+.footer-menu{
+    display:flex;
+    flex-wrap:wrap;
+}
+
+.vert-menu{
+    display:flex;
+    flex-direction: column;
+    
+
+}
+
+.footer-elements{
+    text-transform: uppercase;
+    text-decoration: none;
+    background-color:none;
+    color:black;
+    padding:15px;
+}

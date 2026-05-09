@@ -1,0 +1,9 @@
+console.log("ok")
+
+document.addEventListener("click", (event) => {
+    if (event.target.tagName == "IMG") {
+        alert("cats")
+    } 
+});
+
+ 

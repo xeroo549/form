@@ -1,0 +1,73 @@
+body{
+    background-color: black;
+    color:white;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.increase{
+    margin:20px;
+    margin-left:100px;
+    margin-top:-70px;
+    padding:20px;
+    padding-top:40px;
+    padding-bottom:40px;
+    border:none;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    border-radius:40px;
+    font-size:20px;
+}
+
+.counter{
+    font-size:80px;
+    padding-left:80px;
+}
+
+.decrease{
+    border:none;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size:20px;
+    margin-top:10px;
+}
+.reset{
+    border:none;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size:20px;
+    padding-left:22px;
+    padding-right:21px;
+    margin-top:10px;
+}
+
+.increase1{
+    margin:20px;
+    margin-left:100px;
+    margin-top:-70px;
+    padding:20px;
+    padding-top:40px;
+    padding-bottom:40px;
+    border:none;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    border-radius:40px;
+    font-size:16px;
+}
+
+.counter1{
+    font-size:60px;
+    padding-left:80px;
+}
+
+.decrease1{
+    border:none;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size:16px;
+    margin-top:10px;
+    padding-left:8px;
+    padding-right:8px;
+}
+.reset1{
+    border:none;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size:16px;
+    padding-left:21px;
+    padding-right:21px;
+    margin-top:10px;
+}

@@ -1,0 +1,161 @@
+<html>
+<head>
+    <title>Vicounter</title>
+    <link rel="stylesheet"  href="./styles.css">
+</head>
+
+<body>
+    <script src='./viscript.js' lang="javaScript"></script>
+    <div>
+        <a class="counter">0</a>
+    </div>
+    <div>
+        <button class="reset">Reset</button>
+        <div>
+            <button class="decrease">Decrease</button>
+        </div>
+    </div>
+    <button class="increase">Increase</button>
+        <div>
+        <a class="counter1">0</a>
+    </div>
+    <div>
+        <button class="reset1">Reset</button>
+        <div>
+            <button class="decrease1">Decrease</button>
+        </div>
+    </div>
+    <button class="increase1">Increase</button>
+</body>
+    <style>
+        body{
+    background-color: black;
+    color:white;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding:40px;
+}
+
+button{
+    display: flex;
+    gap: 12px
+}
+
+.increase{
+    margin:20px;
+    margin-left:270px;
+    margin-top:-160px;
+    padding:20px;
+    padding-top:40px;
+    padding-bottom:40px;
+    border:none;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    border-radius:40px;
+    font-size:60px;
+}
+
+.counter{
+    font-size:200px;
+    padding-left:80px;
+}
+
+.decrease{
+    border:none;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size:60px;
+    margin-top:10px;
+}
+.reset{
+    border:none;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size:60px;
+    padding-left:54px;
+    padding-right:54px;
+    margin-top:10px;
+}
+
+.increase1{
+    margin:20px;
+    margin-left:220px;
+    margin-top:-140px;
+    padding:20px;
+    padding-top:40px;
+    padding-bottom:40px;
+    border:none;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    border-radius:40px;
+    font-size:48px;
+}
+
+.counter1{
+    font-size:160px;
+    padding-left:80px;
+}
+
+.decrease1{
+    border:none;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size:48px;
+    margin-top:10px;
+    padding-left:8px;
+    padding-right:8px;
+}
+.reset1{
+    border:none;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size:48px;
+    padding-left:46px;
+    padding-right:46px;
+    margin-top:10px;
+}
+    </style>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+    let counter = document.querySelector(".counter");
+    const increaseBtn = document.querySelector(".increase");
+    const decreaseBtn = document.querySelector(".decrease");
+    const resetBtn = document.querySelector(".reset");
+    let count = 0;
+    let counter1 = document.querySelector(".counter1");
+    const increaseBtn1 = document.querySelector(".increase1");
+    const decreaseBtn1 = document.querySelector(".decrease1");
+    const resetBtn1 = document.querySelector(".reset1");
+    let count1 = 0;
+
+    increaseBtn.addEventListener("click", () => {
+        count = count + 1;
+        counter.innerHTML = count;
+    });
+
+    decreaseBtn.addEventListener("click", () => {
+        count = count - 1;
+        counter.innerHTML = count;
+    });
+
+    resetBtn.addEventListener("click", () => {
+        count = 0;
+        counter.innerHTML = count;
+    });
+    increaseBtn1.addEventListener("click", () => {
+        count1 = count1 + 1;
+        counter1.innerHTML = count1;
+    });
+
+    decreaseBtn1.addEventListener("click", () => {
+        count1 = count1 - 1;
+        counter1.innerHTML = count1;
+    });
+
+    resetBtn1.addEventListener("click", () => {
+        count1 = 0;
+        counter1.innerHTML = count1;
+    });
+
+});
+    </script>
+
+
+</html>
